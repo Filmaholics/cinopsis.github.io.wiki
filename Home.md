@@ -24,7 +24,7 @@ After reaching the landing page above and clicking on the login button, this is 
 
 ## Register
 
-If the user does not have an account they can click on the register button which will lead to the screen below where users can register for an account.
+If the user does not have an account they can click on the blue register link which will lead to the screen below where users can register for an account.
 
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/reg.png]]
 
