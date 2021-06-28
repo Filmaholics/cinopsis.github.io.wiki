@@ -33,7 +33,7 @@ If the user does not have an account they can click on the blue register link wh
 
 ## Profile
 
-The profile page provides the user with their information which was entered upon registering. 
+The profile page provides the user with their information which was entered upon registering. Users also have the option to edit their profile 
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/profile.png]]
 
 ## Browse Movie
