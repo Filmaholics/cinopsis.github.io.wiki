@@ -52,5 +52,8 @@ This page shows all the reviews the user have written so far.
 
 [[https://github.com/Filmaholics/cinopsis.github.io/blob/main/myreview.png]]
 
+## Security Notes
+
+User are discourage from putting personal informations on their reviews as they are not deletable. 
 
 
